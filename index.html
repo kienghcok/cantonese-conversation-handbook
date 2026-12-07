@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>粵語會話寶典 · 互動速查網頁版</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%2377618a'/><text x='32' y='44' font-size='34' font-weight='800' text-anchor='middle' fill='%23fff'>粵</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="章節目錄">
+      <div class="sidebar-header">
+        <div class="brand-badge">寶</div>
+        <div class="brand-text">
+          <h1 id="bookTitle">粵語會話寶典</h1>
+          <p id="bookSubtitle">情景會話 · 功能應對 · 慣用詞組</p>
+        </div>
+        <button id="closeSidebarBtn" type="button" class="icon-btn mobile-only" aria-label="關閉目錄">✕</button>
+      </div>
+
+      <div class="sidebar-tools">
+        <button id="phraseIndexNavBtn" type="button" class="nav-special-btn">
+          <span>🔤 詞組音序索引</span>
+          <span id="phraseCountBadge" class="nav-count-pill">0</span>
+        </button>
+      </div>
+
+      <nav id="chapterNav" class="lesson-nav"></nav>
+    </aside>
+
+    <div class="main-wrapper">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="menuToggleBtn" type="button" class="pill-btn mobile-only">☰ 目錄</button>
+        </div>
+
+        <div class="search-box-wrap">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input
+            id="globalSearchInput"
+            type="search"
+            class="search-input"
+            placeholder="搜編號(001)、會話、普通話或慣用詞組..."
+            autocomplete="off"
+          />
+          <button id="clearSearchBtn" type="button" class="search-clear-btn" aria-label="清除搜尋" hidden>✕</button>
+        </div>
+
+        <div class="topbar-controls">
+          <button id="maskModeBtn" type="button" class="pill-btn" title="切換背誦遮罩：正常 / 遮譯文 / 遮拼音">正常</button>
+          <button id="pinyinSchemeBtn" type="button" class="pill-btn" title="切換注音方案：廣州話拼音 / 香港粵拼">廣拼</button>
+        </div>
+      </header>
+
+      <main id="mainContainer" class="lesson-container"></main>
+    </div>
+  </div>
+
+  <!-- 底部浮動迷你播放條 -->
+  <div id="miniPlayer" class="mini-player" aria-live="polite">
+    <div class="mini-player-inner">
+      <div class="wave-bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="mini-player-info">
+        <div id="miniPlayerText" class="mini-player-text">正在播放錄音...</div>
+        <div class="mini-progress-track">
+          <div id="miniProgressFill" class="mini-progress-fill"></div>
+        </div>
+      </div>
+      <button id="miniStopBtn" type="button" class="pill-btn mini-stop-btn">■ 停止</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="audio-map.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
