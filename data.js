@@ -14239,7 +14239,7 @@ window.HANDBOOK_DATA = {
               "mandarin": "對啊，可行性報告十分重要，我們千萬不能自己把自己給搞砸了。"
             },
             {
-              "cantonese": "盲春春噉，死都唔知點死。",
+              "cantonese": "盲舂舂噉，死都唔知點死。",
               "pinyin": "Mang⁴zung¹zung¹ gem², séi² dou¹ m⁴ ji¹ dim² séi².",
               "mandarin": "盲目從事，說垮台就垮台。"
             }
@@ -14252,10 +14252,10 @@ window.HANDBOOK_DATA = {
               "example": "唔好隨便借錢俾人，亦唔好隨便問人借錢，噉好容易玩死自己㗎。"
             },
             {
-              "term": "盲春春",
+              "term": "盲舂舂",
               "pinyin": "mang⁴zung¹zung¹",
               "desc": "指輕率或魯莽從事。",
-              "example": "投資嘅嘢，要做足功課至好呀，盲春春噉實撞板。（準吃虧。）"
+              "example": "投資嘅嘢，要做足功課至好呀，盲舂舂噉實撞板。（準吃虧。）"
             }
           ]
         },
